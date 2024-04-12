@@ -1,7 +1,7 @@
 # Notification when window size changes
 
 * Create empty game object **ScreenDetector**.
-* Add script **ScreenDetector.cs**:
+* Add script **ScreenDetector.cs** to game object *ScreenDetector*:
 
 ```cs
 using System;
