@@ -7,7 +7,7 @@ In a 2D game with an orthographic camera, it can make sense to calculate the siz
 ```cs
 public static class Extension
 {
-    public static Vector2 GetOrthographicSize(this Camera camera)
+    public static Vector2 GetOrthographicDimensions(this Camera camera)
     {
         float height = camera.orthographicSize * 2;
         float width = camera.aspect * height;
@@ -16,7 +16,7 @@ public static class Extension
     }
 }
 
-var size = Camera.main.GetOrthographicSize();
+Vector2 size = Camera.main.GetOrthographicDimensions();
 ```
 
 
