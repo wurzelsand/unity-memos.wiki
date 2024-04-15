@@ -19,4 +19,16 @@ public static class Extension
 Vector2 size = Camera.main.GetOrthographicDimensions();
 ```
 
+Alternative:
+
+```cs
+public static Vector2 GetOrthographicDimensions2(this Camera camera)
+{
+    Vector3 bottomLeft = camera.ScreenToWorldPoint(Vector3.zero);
+    Vector3 topRight = camera.ScreenToWorldPoint(new Vector3(Screen.width, Screen.height, 0));
+
+    return new Vector2(topRight.x - bottomLeft.x, topRight.y - bottomLeft.y);
+}
+```
+
 
